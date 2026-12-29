@@ -1,8 +1,5 @@
 # `kure-i-arz-ofisi`
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **Küre-i Arz Ofisi: Rızık, Esbab, İnfak ve Sa'y Ontolojisi Hesaplamalı Simülasyonu**
 
 > *"İnsanın atalet (eylemsizlik) azabından kurtarılıp, sa'y (çalışma) eğlencesiyle kâinat sistemine entegre edilmesinin sibernetik, ontolojik ve bilişsel modellemesi."*
